@@ -1,0 +1,14 @@
+
+  Obs  Customer_id  Age  Gender  Transaction_ID  OrderHour  OrderTiming
+-----  -----------  ---  ------  --------------  ---------  -----------
+    1          101   22  F       T0001                   6  EarlyBird
+    2          102   41  M       T0002                  13  DayShift
+    3          103   61  F       T0003                  18  WorkClass
+    4          104   18  M       T0004                  23  NightOwl
+    5          105   30  F       T0005                   9  EarlyBird
+    6          106   52  M       T0006                  14  DayShift
+    7          107   45  F       T0007                  19  WorkClass
+    8          108   33  M       T0008                   2  NightOwl
+    9          109   27  F       T0009                   7  EarlyBird
+   10          110   58  M       T0010                  16  DayShift
+

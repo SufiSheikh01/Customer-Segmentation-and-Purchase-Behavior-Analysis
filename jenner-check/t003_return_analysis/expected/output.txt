@@ -1,0 +1,20 @@
+Age
+---
+ 41
+P_CATEGORY
+-----------
+Electronics
+State
+-----------
+Maharashtra
+Discount
+--------
+       0
+Age  State        Discount  P_CATEGORY
+---  -----------  --------  -----------
+ 18  Rajasthan           0  Grocery
+ 22  Maharashtra         0  Electronics
+ 27  Maharashtra      -200  Electronics
+ 30  TamilNadu           0  Electronics
+ 41  Maharashtra       -40  Apparel
+ 41  Maharashtra         0  Apparel

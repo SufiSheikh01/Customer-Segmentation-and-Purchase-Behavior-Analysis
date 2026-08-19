@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_spend_by_dimension",
+  "source_file": "Analysis Code.sas",
+  "source_blob_sha": "6dea9f3d28419c5108f893abda8d4d77865a9854",
+  "source_commit": "4b5df87fbfa9ec55ea12a84724332f9f2c0a9cba",
+  "notes": "Covers the spend-by-product/state/payment-method section (original lines 122-161). Mock 'combined' DATALINES stand in for the author's Customer x Order join output. GROUP BY + SUM + ORDER BY preserved verbatim; monotonic()->outobs=5 substitution noted inline (MONOTONIC() is undocumented/unsupported in real SAS SQL)."
+}

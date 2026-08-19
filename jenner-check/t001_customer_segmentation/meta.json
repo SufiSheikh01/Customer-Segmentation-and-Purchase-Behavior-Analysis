@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_customer_segmentation",
+  "source_file": "Analysis Code.sas",
+  "source_blob_sha": "6dea9f3d28419c5108f893abda8d4d77865a9854",
+  "source_commit": "4b5df87fbfa9ec55ea12a84724332f9f2c0a9cba",
+  "notes": "Covers the join/cleanup/spending-segmentation section (lines 1-83 of the original). PROC IMPORT of the author's unreachable personal-cloud xlsx paths replaced with mock Customer/Orders DATALINES of matching shape; join/discount/segmentation logic preserved verbatim. Dataset renamed order->orders (Jenner PROC SQL rejects unquoted 'order' as a table name) and monotonic()->outobs=10 (MONOTONIC() is undocumented/unsupported in real SAS SQL); both substitutions are noted inline in script.sas."
+}

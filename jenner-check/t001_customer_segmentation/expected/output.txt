@@ -1,0 +1,17 @@
+customer_id  gender  age  city       Segment        Spending_Segment
+-----------  ------  ---  ---------  -------------  ----------------
+        101  F        22  Mumbai     Young Females  Mod
+        101  F        22  Mumbai     Young Females  Mod
+        101  F        22  Mumbai     Young Females  Mod
+        102  M        41  Pune       Mid-age Males  Mod
+        102  M        41  Pune       Mid-age Males  Mod
+        103  F        61  Delhi      Old Females    Low
+        103  F        61  Delhi      Old Females    Low
+        104  M        18  Jaipur     Young Males    Low
+        105  F        30  Chennai    Young Females  Mod
+        105  F        30  Chennai    Young Females  Mod
+        106  M        52  Bangalore  Mid-age Males  Low
+        107  F        45  Hyderabad  Mid-age Femal  Low
+        108  M        33  Kolkata    Young Males    Mod
+        109  F        27  Mumbai     Young Females  Low
+        110  M        58  Delhi      Old Males      Low

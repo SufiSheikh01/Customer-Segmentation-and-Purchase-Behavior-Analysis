@@ -1,0 +1,72 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA Customer
+
+NOTE: Processing inline DATALINES (10 lines)
+
+NOTE: Read 10 rows from DATALINES.
+NOTE: Wrote Customer (10 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA Orders
+
+NOTE: Processing inline DATALINES (15 lines)
+
+NOTE: Read 15 rows from DATALINES.
+NOTE: Wrote Orders (15 rows, 11 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA Orders
+
+
+NOTE: Read 15 rows from Orders.
+NOTE: Wrote Orders (15 rows, 11 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA Orders
+
+
+NOTE: Read 15 rows from Orders.
+NOTE: Wrote Orders (15 rows, 11 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+WARNING: Variable customer_id already exists on file WORK.COMBINED.
+NOTE: Table Combined created.
+NOTE: PROC SQL statement used.
+NOTE: DATA Combined
+
+
+NOTE: Read 15 rows from Combined.
+NOTE: Wrote Combined (15 rows, 16 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA Combined
+
+
+NOTE: Read 15 rows from Combined.
+NOTE: Wrote Combined (15 rows, 17 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=combined
+
+NOTE: Read 15 rows from combined.
+NOTE: Wrote combined (15 rows, 17 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA CustSegSpending
+
+
+NOTE: Read 15 rows from combined.
+NOTE: Wrote CustSegSpending (15 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: PROC SQL statement used.

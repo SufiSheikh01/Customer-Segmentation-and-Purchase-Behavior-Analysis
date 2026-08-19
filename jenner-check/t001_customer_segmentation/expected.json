@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-19T13:15:00Z",
+  "_captured_run_id": "r_ae401fa24882497a80c9d93db6e62246",
+  "status": "ok",
+  "exit_code": 1,
+  "log_contains": [
+    "NOTE: Wrote Customer (10 rows, 6 columns).",
+    "NOTE: Table Combined created.",
+    "NOTE: PROC SORT statement used.",
+    "NOTE: Wrote CustSegSpending (15 rows, 9 columns)."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": ["Variable customer_id already exists on file WORK.COMBINED."]}
+}

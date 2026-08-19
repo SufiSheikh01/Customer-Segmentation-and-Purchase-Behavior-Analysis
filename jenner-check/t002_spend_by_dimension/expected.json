@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-19T13:22:00Z",
+  "_captured_run_id": "r_2dcc434f1143443ca6d1f531580652ce",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Table product_spend created.",
+    "NOTE: Table state_spend created.",
+    "NOTE: Table payment_spend created."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

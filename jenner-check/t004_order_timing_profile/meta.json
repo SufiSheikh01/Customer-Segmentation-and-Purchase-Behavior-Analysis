@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_order_timing_profile",
+  "source_file": "Analysis Code.sas",
+  "source_blob_sha": "6dea9f3d28419c5108f893abda8d4d77865a9854",
+  "source_commit": "4b5df87fbfa9ec55ea12a84724332f9f2c0a9cba",
+  "notes": "Covers the order-timing profile section (original lines 235-258): hour(time) extraction and EarlyBird/DayShift/WorkClass/NightOwl bucketing, unmodified. Mock 'combined' DATALINES stand in for the author's Customer x Order join. Dropped 'format OrderHour Time_Hour.;' -- Time_Hour. is never defined by a PROC FORMAT anywhere in the source script, so it's the author's own leftover/undefined-format reference, not something to reproduce."
+}

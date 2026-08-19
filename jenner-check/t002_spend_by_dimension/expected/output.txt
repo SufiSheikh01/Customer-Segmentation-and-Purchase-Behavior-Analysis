@@ -1,0 +1,20 @@
+Product_ID  P_CATEGORY   Total_Spend
+----------  -----------  -----------
+P003        Electronics         5700
+P001        Electronics         2400
+P007        Apparel             1850
+P002        Apparel             1560
+P005        Apparel              975
+State        Total_Spend
+-----------  -----------
+Maharashtra         5260
+TamilNadu           3200
+WestBengal          1800
+Delhi               1260
+Karnataka            900
+PaymentMethod  Total_Spend
+-------------  -----------
+CreditCard            7910
+DebitCard             3275
+UPI                   1885
+Cash                   300
